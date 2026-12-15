@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Wideband Channel Tracking for Millimeter Wave Massive Mimo Systems with Hybrid Beamforming Reception"
+type: software
+authors:
+  - family-names: "Vlachos"
+    given-names: "Evangelos"
+repository-code: "https://github.com/vlaxose/ICASSP20"
+url: "https://vlachos.science/publication/alexandropoulos-wideband-2020/"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Wideband Channel Tracking for Millimeter Wave Massive Mimo Systems with Hybrid Beamforming Reception"
+  authors:
+    - family-names: "Alexandropoulos"
+      given-names: "George C."
+    - family-names: "Vlachos"
+      given-names: "Evangelos"
+    - family-names: "Thompson"
+      given-names: "J."
+  collection-title: "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  year: 2020
+  doi: "10.1109/ICASSP40776.2020.9053440"
